@@ -1,27 +1,27 @@
 
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00FF9C,100:003B2F&height=200&section=header&text=AMRITANGSHU%20DEY&fontSize=42&fontColor=E8FFF2&fontAlignY=38&stroke=00FF9C&strokeWidth=1&animation=twinkling&desc=SOC%20ANALYST%20%2F%2F%20BLUE%20TEAM&descSize=15&descAlignY=60" width="100%" alt="Amritangshu Dey | SOC Analyst"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:00FF9C,100:003B2F&text=AMRITANGSHU%20DEY&fontSize=42&fontColor=FFFFFF&fontAlignY=40&stroke=00FF9C&strokeWidth=1&animation=twinkling&desc=SOC%20ANALYST%20%2F%2F%20BLUE%20TEAM&descSize=15&descAlignY=60" width="100%" alt="Amritangshu Dey | SOC Analyst"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=%5B+SOC+%5D+MONITORING+SECURITY+TELEMETRY;%5B+THREAT+INTEL+%5D+ANALYSING+IOCs;%5B+BLUE+TEAM+%5D+DETECTION+ENGINEERING;%5B+STATUS+%5D+INVESTIGATE.+DETECT.+RESPOND." alt="Animated SOC terminal status"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=%5B+SOC+%5D+MONITORING+SECURITY+TELEMETRY;%5B+THREAT+INTEL+%5D+ANALYSING+IOCs;%5B+BLUE+TEAM+%5D+DETECTION+ENGINEERING;%5B+STATUS+%5D+INVESTIGATE.+DETECT.+RESPOND." alt="Animated SOC terminal"/>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/amritangshu-dey-infosec/">
-<img src="https://img.shields.io/badge/LINKEDIN-00FF9C?style=flat-square&logo=linkedin&logoColor=050B10" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-00FF9C?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/>
 </a>
 <a href="https://tryhackme.com/p/deamritangshuSOC">
-<img src="https://img.shields.io/badge/TRYHACKME-00FF9C?style=flat-square&logo=tryhackme&logoColor=050B10" alt="TryHackMe"/>
+<img src="https://img.shields.io/badge/TRYHACKME-00FF9C?style=flat-square&logo=tryhackme&logoColor=000000" alt="TryHackMe"/>
 </a>
 <a href="https://medium.com/@amritangshu.official">
-<img src="https://img.shields.io/badge/MEDIUM-00FF9C?style=flat-square&logo=medium&logoColor=050B10" alt="Medium"/>
+<img src="https://img.shields.io/badge/MEDIUM-00FF9C?style=flat-square&logo=medium&logoColor=000000" alt="Medium"/>
 </a>
 <a href="mailto:workspace.amritangshu@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-00FF9C?style=flat-square&logo=gmail&logoColor=050B10" alt="Email"/>
+<img src="https://img.shields.io/badge/CONTACT-00FF9C?style=flat-square&logo=gmail&logoColor=000000" alt="Email"/>
 </a>
 
 </div>
+
 
 ---
 
