@@ -2,11 +2,24 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B14,100:123C32&height=180&section=header&text=AMRITANGSHU%20DEY&fontSize=38&fontColor=E8FFF2&animation=fadeIn&fontAlignY=38&desc=SOC%20ANALYST%20%7C%20BLUE%20TEAM&descSize=14&descAlignY=60" width="100%" alt="Amritangshu Dey — SOC Analyst"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00FF9C,100:003B2F&height=200&section=header&text=AMRITANGSHU%20DEY&fontSize=42&fontColor=E8FFF2&fontAlignY=38&stroke=00FF9C&strokeWidth=1&animation=twinkling&desc=SOC%20ANALYST%20%2F%2F%20BLUE%20TEAM&descSize=15&descAlignY=60" width="100%" alt="Amritangshu Dey | SOC Analyst"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=75F0B0&center=true&vCenter=true&width=600&lines=Monitor.+Investigate.+Detect.+Respond.;Security+Operations+%7C+Threat+Detection;Building+better+defensive+capabilities." alt="Animated cybersecurity introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=%5B+SOC+%5D+MONITORING+SECURITY+TELEMETRY;%5B+THREAT+INTEL+%5D+ANALYSING+IOCs;%5B+BLUE+TEAM+%5D+DETECTION+ENGINEERING;%5B+STATUS+%5D+INVESTIGATE.+DETECT.+RESPOND." alt="Animated SOC terminal status"/>
 
-[LinkedIn](https://www.linkedin.com/in/amritangshu-dey-infosec/) · [TryHackMe](https://tryhackme.com/p/deamritangshuSOC) · [Medium](https://medium.com/@amritangshu.official) · [Email](mailto:workspace.amritangshu@gmail.com)
+<br/>
+
+<a href="https://www.linkedin.com/in/amritangshu-dey-infosec/">
+<img src="https://img.shields.io/badge/LINKEDIN-00FF9C?style=flat-square&logo=linkedin&logoColor=050B10" alt="LinkedIn"/>
+</a>
+<a href="https://tryhackme.com/p/deamritangshuSOC">
+<img src="https://img.shields.io/badge/TRYHACKME-00FF9C?style=flat-square&logo=tryhackme&logoColor=050B10" alt="TryHackMe"/>
+</a>
+<a href="https://medium.com/@amritangshu.official">
+<img src="https://img.shields.io/badge/MEDIUM-00FF9C?style=flat-square&logo=medium&logoColor=050B10" alt="Medium"/>
+</a>
+<a href="mailto:workspace.amritangshu@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT-00FF9C?style=flat-square&logo=gmail&logoColor=050B10" alt="Email"/>
+</a>
 
 </div>
 
