@@ -1,4 +1,4 @@
-# Amritangshu Dey | SOC Analyst & Blue Teamer
+
 
 <div align="center">
 
