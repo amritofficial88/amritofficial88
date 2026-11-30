@@ -1,184 +1,106 @@
- <div align="center">
+# Amritangshu Dey | SOC Analyst & Blue Teamer
 
-<!-- ANIMATED HACKER TERMINAL HEADER -->
-<img width="100%" src="YOUR_TOP_HACKER_TERMINAL_GIF_URL" alt="Animated Hacker Terminal Banner"/>
+<div align="center">
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B14,100:123C32&height=180&section=header&text=AMRITANGSHU%20DEY&fontSize=38&fontColor=E8FFF2&animation=fadeIn&fontAlignY=38&desc=SOC%20ANALYST%20%7C%20BLUE%20TEAM&descSize=14&descAlignY=60" width="100%" alt="Amritangshu Dey — SOC Analyst"/>
 
-# AMRITANGSHU DEY
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=75F0B0&center=true&vCenter=true&width=600&lines=Monitor.+Investigate.+Detect.+Respond.;Security+Operations+%7C+Threat+Detection;Building+better+defensive+capabilities." alt="Animated cybersecurity introduction"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=900&color=00FF88&center=true&vCenter=true&width=650&lines=%3E+Cybersecurity+Graduate;%3E+SOC+%7C+Blue+Team+%7C+Threat+Detection;%3E+Monitor.+Investigate.+Detect.+Respond." />
-
-<a href="https://www.linkedin.com/in/amritangshu-dey-infosec/"><img src="https://img.shields.io/badge/LINKEDIN-00BCD4?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
-<a href="https://tryhackme.com/p/deamritangshuSOC"><img src="https://img.shields.io/badge/TRYHACKME-00C853?style=for-the-badge&logo=tryhackme&logoColor=black"/></a>
-<a href="https://medium.com/@amritangshu.official"><img src="https://img.shields.io/badge/MEDIUM-FFFFFF?style=for-the-badge&logo=medium&logoColor=black"/></a>
-<a href="mailto:workspace.amritangshu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF5252?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+[LinkedIn](https://www.linkedin.com/in/amritangshu-dey-infosec/) · [TryHackMe](https://tryhackme.com/p/deamritangshuSOC) · [Medium](https://medium.com/@amritangshu.official) · [Email](mailto:workspace.amritangshu@gmail.com)
 
 </div>
 
 ---
 
-### `01 // IDENTITY`
+## `$ whoami`
 
-Cybersecurity graduate from VIT Bhopal University, focused on Security Operations, Threat Intelligence, Detection Engineering, and Blue Teaming.
+I'm **Amritangshu Dey**, a cybersecurity practitioner focused on Security Operations, threat investigation, and detection engineering.
 
-```yaml
-name: Amritangshu Dey
-degree: B.Tech CSE - Cyber Security & Digital Forensics
-cgpa: 8.68
-experience: IT Intern - IRCTC
-focus:
-  - SOC Operations
-  - Threat Detection
-  - Incident Investigation
-  - Security Monitoring
-```
+I work with security telemetry, investigate suspicious activity, and develop detection logic to improve defensive visibility.
 
-### `02 // SECURITY INTELLIGENCE`
+- **Experience:** Information Technology Intern at IRCTC
+- **Education:** B.Tech CSE — Cyber Security & Digital Forensics, VIT Bhopal University
+- **Focus:** SOC Operations · Blue Team · Threat Detection
+- **Location:** India
 
-| Metric | Achievement |
-|:--|--:|
-| IOC Repository | 2,000+ |
-| Detection Rules | 10+ |
-| TryHackMe Labs | 100+ |
-| Blue Team Challenges | 30+ |
-| TryHackMe Ranking | Top 5% |
-| CTF Achievement | 3rd Place |
-
-### `03 // TECHNICAL ARSENAL`
-
-<div align="center">
-
-**SECURITY OPERATIONS**
-
-<img src="https://skillicons.dev/icons?i=python,bash,powershell,linux,windows" />
-
-`Splunk` `Wazuh` `Sigma` `MITRE ATT&CK` `Incident Response`
-
-**NETWORK DEFENCE**
-
-<img src="https://skillicons.dev/icons?i=wireshark,kali,cloudflare" />
-
-`Suricata` `Nmap` `PCAP Analysis` `Network Monitoring`
-
-**SECURITY TESTING**
-
-`Burp Suite` `Metasploit` `VirusTotal` `OSINT` `Digital Forensics`
-
-</div>
-
-### `04 // EXPERIENCE`
+## `$ experience`
 
 **Information Technology Intern — IRCTC**
 
-`MAY 2025 — JULY 2025`
+`May 2025 – July 2025` · New Delhi, India
 
-- Compiled 2,000+ IOCs and threat keywords.
+- Built a repository of 2,000+ IOCs and threat keywords.
 - Analysed IPS and network security logs across NOC and Payment Gateway environments.
-- Investigated suspicious activity and supported incident escalation.
-- Reduced initial investigation time by approximately 30%.
+- Investigated alerts, assessed severity, and escalated high-impact incidents.
+- Used threat intelligence and log analysis to support investigations.
 
-### `05 // PROJECTS`
+## `$ projects`
 
-<details>
-<summary><b>Detection Engineering & SIEM Analysis</b></summary>
+| Project | What I worked on |
+|---|---|
+| Log Analysis & Detection | Splunk and Sigma detections for Windows event logs, mapped to MITRE ATT&CK. |
+| Network Intrusion Detection | Suricata alerts, PCAP analysis, and network traffic investigation. |
+| File Integrity Monitoring | Python utility to detect unauthorized file and directory changes. |
+| Secure EHR Analytics | Privacy-preserving analytics using Federated Learning and Homomorphic Encryption. |
+| IrisShield | Iris recognition workflow using Python and OpenCV. |
 
-Developed 10+ Splunk and Sigma detection rules using Windows Event Logs and MITRE ATT&CK.
+## `$ toolkit`
 
-`SPLUNK` `SIGMA` `MITRE ATT&CK`
+**SOC & Detection**
 
-</details>
+`Splunk` `Wazuh` `Sigma` `MITRE ATT&CK` `Incident Response` `Threat Intelligence`
 
-<details>
-<summary><b>Network Intrusion Detection</b></summary>
+**Network & Investigation**
 
-Analysed simulated attacks and investigated 25+ security events using IDS alerts and packet captures.
+`Wireshark` `Suricata` `Nmap` `VirusTotal` `PCAP Analysis` `Digital Forensics`
 
-`SURICATA` `WIRESHARK` `PCAP`
+**Scripting & Platforms**
 
-</details>
+`Python` `Bash` `PowerShell` `Linux` `Windows` `AWS` `SQL`
 
-<details>
-<summary><b>Python File Integrity Monitoring</b></summary>
+## `$ certifications`
 
-Developed a file integrity monitoring utility using cryptographic hashing to detect unauthorized modifications.
+- Certified AppSec Practitioner (CAP) — The SecOps Group
+- SC-900: Security, Compliance & Identity Fundamentals — Microsoft
+- NSE 1 & NSE 2 — Fortinet
+- CompTIA Security+ (SY0-701) — In Progress
 
-`PYTHON` `SHA HASHING`
+## `$ training`
 
-</details>
+[TryHackMe Profile](https://tryhackme.com/p/deamritangshuSOC)
 
-<details>
-<summary><b>Secure EHR Analytics</b></summary>
+- 100+ labs completed
+- 30+ Blue Team challenges
+- Top 5% global standing
+- 3rd Place — VITB Annual Tech-Fest 2025
 
-Privacy-preserving healthcare analytics using Federated Learning and Homomorphic Encryption.
+## `$ currently_working_on`
 
-[Repository](https://github.com/amritofficial88/Secure-EHR-Analytics-using-FL-and-HE)
+- CVE tracking and vulnerability analysis
+- Advanced Splunk SPL and detection development
+- macOS security
 
-</details>
-
-<details>
-<summary><b>IrisShield — Biometric Recognition</b></summary>
-
-Iris recognition using image preprocessing, feature extraction, and iris-code comparison.
-
-[Repository](https://github.com/amritofficial88/IrisShield_Bio-Metric-Recognition)
-
-</details>
-
-### `06 // CERTIFICATIONS`
-
-- Certified AppSec Practitioner — The SecOps Group
-- Microsoft SC-900
-- Fortinet NSE 1 & NSE 2
-- CompTIA Security+ — In Progress
-
-### `07 // CURRENT OPERATIONS`
-
-```yaml
-learning:
-  - Advanced Splunk SPL
-  - Detection Engineering
-  - macOS Security
-  - Vulnerability Analysis
-
-open_to:
-  - SOC Analyst Roles
-  - Security Operations
-  - Threat Detection
-  - Blue Team Opportunities
-```
-
-### `08 // GITHUB ACTIVITY`
+## `$ github_telemetry`
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amritofficial88&theme=github_dark"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amritofficial88&theme=github_dark" width="100%" alt="GitHub contribution summary"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amritofficial88&theme=github_dark"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amritofficial88&theme=github_dark"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amritofficial88&theme=github_dark" width="49%" alt="GitHub statistics"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amritofficial88&theme=github_dark" width="49%" alt="Repository languages"/>
 
 </div>
 
----
+## `$ connect`
+
+Open to connecting with SOC professionals, Blue Team practitioners, and security researchers.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0B1715?style=flat-square&logo=linkedin&logoColor=75F0B0)](https://www.linkedin.com/in/amritangshu-dey-infosec/)
+[![Email](https://img.shields.io/badge/Email-Contact-0B1715?style=flat-square&logo=gmail&logoColor=75F0B0)](mailto:workspace.amritangshu@gmail.com)
 
 <div align="center">
 
-### `09 // CONNECTION ESTABLISHED`
-
-**Let's build a more secure digital world.**
-
-<a href="https://www.linkedin.com/in/amritangshu-dey-infosec/"><img src="https://img.shields.io/badge/LINKEDIN-00BCD4?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
-<a href="mailto:workspace.amritangshu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF5252?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<br/>
-
-```text
-[ RECON ] ---> [ DETECT ] ---> [ INVESTIGATE ] ---> [ DEFEND ]
-```
-
-<br/>
-
-<!-- ANIMATED CYBER DASHBOARD FOOTER -->
-<img width="100%" src="YOUR_BOTTOM_CYBER_DASHBOARD_GIF_URL" alt="Animated Cybersecurity Dashboard"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123C32,100:050B14&height=80&section=footer" width="100%" alt="Footer"/>
 
 </div>
+
