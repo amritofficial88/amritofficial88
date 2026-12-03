@@ -61,7 +61,7 @@ more still left to work on...
 
 ## `$ toolkit`
 
-**SOC & Detection**
+**SOC & Detection :**
 
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge)
 ![Wazuh](https://img.shields.io/badge/Wazuh-000000?style=for-the-badge)
@@ -70,7 +70,7 @@ more still left to work on...
 ![Incident Response](https://img.shields.io/badge/Incident-Response-000000?style=for-the-badge)
 ![Threat Intelligence](https://img.shields.io/badge/Threat-Intelligence-000000?style=for-the-badge)
 
-**Network & Investigation**
+**Network & Investigation :**
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-000000?style=for-the-badge)
 ![Suricata](https://img.shields.io/badge/Suricata-000000?style=for-the-badge)
@@ -79,7 +79,7 @@ more still left to work on...
 ![PCAP Analysis](https://img.shields.io/badge/PCAP-Analysis-000000?style=for-the-badge)
 ![Forensics](https://img.shields.io/badge/Forensics-000000?style=for-the-badge)
 
-**Scripting & Platforms**
+**Scripting & Platforms :**
 
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge)
 ![Bash](https://img.shields.io/badge/Bash-000000?style=for-the-badge)
