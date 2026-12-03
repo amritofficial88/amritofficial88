@@ -32,8 +32,7 @@ I'm **Amritangshu Dey**, a cybersecurity practitioner focused on Security Operat
 I work with security telemetry, investigate suspicious activity, and develop detection logic to improve defensive visibility.
 
 - **Experience:** Information Technology Intern at IRCTC
-- **Education:** B.Tech CSE — Cyber Security & Digital Forensics, VIT (Graduated <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/6dd9117c-5ea4-41b3-8597-7d50b42c2d10" />
-2026)
+- **Education:** B.Tech CSE — Cyber Security & Digital Forensics, VIT (Graduated-2026)
 - **Focus:** SOC Operations · Incident Response · Technical Support
 - **Location:** India (Bharat)
 
