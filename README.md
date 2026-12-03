@@ -63,15 +63,31 @@ more still left to work on...
 
 **SOC & Detection**
 
-`Splunk` `Wazuh` `Sigma` `MITRE ATT&CK` `Incident Response` `Threat Intelligence`
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge)
+![Wazuh](https://img.shields.io/badge/Wazuh-000000?style=for-the-badge)
+![Sigma](https://img.shields.io/badge/Sigma-000000?style=for-the-badge)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT&CK-000000?style=for-the-badge)
+![Incident Response](https://img.shields.io/badge/Incident-Response-000000?style=for-the-badge)
+![Threat Intelligence](https://img.shields.io/badge/Threat-Intelligence-000000?style=for-the-badge)
 
 **Network & Investigation**
 
-`Wireshark` `Suricata` `Nmap` `VirusTotal` `PCAP Analysis` `Digital Forensics`
+![Wireshark](https://img.shields.io/badge/Wireshark-000000?style=for-the-badge)
+![Suricata](https://img.shields.io/badge/Suricata-000000?style=for-the-badge)
+![Nmap](https://img.shields.io/badge/Nmap-000000?style=for-the-badge)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-000000?style=for-the-badge)
+![PCAP Analysis](https://img.shields.io/badge/PCAP-Analysis-000000?style=for-the-badge)
+![Forensics](https://img.shields.io/badge/Forensics-000000?style=for-the-badge)
 
 **Scripting & Platforms**
 
-`Python` `Bash` `PowerShell` `Linux` `Windows` `AWS` `SQL`
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge)
+![Bash](https://img.shields.io/badge/Bash-000000?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-000000?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge)
+![Windows](https://img.shields.io/badge/Windows-000000?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-000000?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge)
 
 ## `$ certifications`
 
