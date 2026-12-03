@@ -32,11 +32,12 @@ I'm **Amritangshu Dey**, a cybersecurity practitioner focused on Security Operat
 I work with security telemetry, investigate suspicious activity, and develop detection logic to improve defensive visibility.
 
 - **Experience:** Information Technology Intern at IRCTC
-- **Education:** B.Tech CSE — Cyber Security & Digital Forensics, VIT Bhopal University
-- **Focus:** SOC Operations · Blue Team · Threat Detection
-- **Location:** India
+- **Education:** B.Tech CSE — Cyber Security & Digital Forensics, VIT (Graduated <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/6dd9117c-5ea4-41b3-8597-7d50b42c2d10" />
+2026)
+- **Focus:** SOC Operations · Incident Response · Technical Support
+- **Location:** India (Bharat)
 
-## `$ experience`
+## `$ first work_experience`
 
 **Information Technology Intern — IRCTC**
 
@@ -44,8 +45,8 @@ I work with security telemetry, investigate suspicious activity, and develop det
 
 - Built a repository of 2,000+ IOCs and threat keywords.
 - Analysed IPS and network security logs across NOC and Payment Gateway environments.
-- Investigated alerts, assessed severity, and escalated high-impact incidents.
-- Used threat intelligence and log analysis to support investigations.
+- Investigated alerts, assessed severity, and escalated few high-impact incidents.
+- Used threat intelligence and log analysis tools  to support investigations.
 
 ## `$ projects`
 
@@ -56,6 +57,8 @@ I work with security telemetry, investigate suspicious activity, and develop det
 | File Integrity Monitoring | Python utility to detect unauthorized file and directory changes. |
 | Secure EHR Analytics | Privacy-preserving analytics using Federated Learning and Homomorphic Encryption. |
 | IrisShield | Iris recognition workflow using Python and OpenCV. |
+
+more still left to work on...
 
 ## `$ toolkit`
 
@@ -76,21 +79,22 @@ I work with security telemetry, investigate suspicious activity, and develop det
 - Certified AppSec Practitioner (CAP) — The SecOps Group
 - SC-900: Security, Compliance & Identity Fundamentals — Microsoft
 - NSE 1 & NSE 2 — Fortinet
-- CompTIA Security+ (SY0-701) — In Progress
+- CompTIA Security+ (SY0-701) — (On Progress)
 
 ## `$ training`
 
 [TryHackMe Profile](https://tryhackme.com/p/deamritangshuSOC)
 
-- 100+ labs completed
-- 30+ Blue Team challenges
-- Top 5% global standing
+- 100+ labs blue teaming labs completed
+- 30+ Blue Team challenges done
+- Top 5% global standing on TryHackMe
 - 3rd Place — VITB Annual Tech-Fest 2025
 
 ## `$ currently_working_on`
 
+- AI X Security Automations
 - CVE tracking and vulnerability analysis
-- Advanced Splunk SPL and detection development
+- Advanced Splunk SPL and detection checking
 - macOS security
 
 ## `$ github_telemetry`
