@@ -104,6 +104,12 @@ I work with security telemetry, investigate suspicious activity, and develop det
 
 </div>
 
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)
+
+</div>
+
 ## `$ connect`
 
 Open to connecting with SOC professionals, Blue Team practitioners, and security researchers.
