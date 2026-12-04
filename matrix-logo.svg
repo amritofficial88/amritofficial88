@@ -1,0 +1,181 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="320"
+     viewBox="0 0 1200 320">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#001a08"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="40" height="40"
+             patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40"
+            fill="none" stroke="#00ff41"
+            stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="screen">
+      <rect width="1200" height="320" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#screen)">
+
+    <!-- Background -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <!-- Matrix rain -->
+    <g fill="#00ff41"
+       font-family="monospace"
+       font-size="17"
+       opacity=".75">
+
+      <g>
+        <text x="40" y="0">0101<tspan x="40" dy="22">1010</tspan>
+          <tspan x="40" dy="22">0110</tspan>
+          <tspan x="40" dy="22">1101</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -130" to="0 390"
+            dur="5s" repeatCount="indefinite"/>
+        </text>
+      </g>
+
+      <g>
+        <text x="130" y="0">1100<tspan x="130" dy="22">0101</tspan>
+          <tspan x="130" dy="22">1011</tspan>
+          <tspan x="130" dy="22">0010</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -300" to="0 390"
+            dur="7s" repeatCount="indefinite"/>
+        </text>
+      </g>
+
+      <g>
+        <text x="250" y="0">1010<tspan x="250" dy="22">0011</tspan>
+          <tspan x="250" dy="22">1110</tspan>
+          <tspan x="250" dy="22">0101</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -220" to="0 390"
+            dur="6s" repeatCount="indefinite"/>
+        </text>
+      </g>
+
+      <g>
+        <text x="390" y="0">0110<tspan x="390" dy="22">1101</tspan>
+          <tspan x="390" dy="22">0011</tspan>
+          <tspan x="390" dy="22">1010</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -350" to="0 390"
+            dur="8s" repeatCount="indefinite"/>
+        </text>
+      </g>
+
+      <g>
+        <text x="540" y="0">1011<tspan x="540" dy="22">0100</tspan>
+          <tspan x="540" dy="22">1101</tspan>
+          <tspan x="540" dy="22">0010</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -180" to="0 390"
+            dur="5.5s" repeatCount="indefinite"/>
+        </text>
+      </g>
+
+      <g>
+        <text x="680" y="0">0101<tspan x="680" dy="22">1110</tspan>
+          <tspan x="680" dy="22">0010</tspan>
+          <tspan x="680" dy="22">1100</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -280" to="0 390"
+            dur="7s" repeatCount="indefinite"/>
+        </text>
+      </g>
+
+      <g>
+        <text x="830" y="0">1101<tspan x="830" dy="22">0010</tspan>
+          <tspan x="830" dy="22">1011</tspan>
+          <tspan x="830" dy="22">0100</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -150" to="0 390"
+            dur="6s" repeatCount="indefinite"/>
+        </text>
+      </g>
+
+      <g>
+        <text x="980" y="0">0011<tspan x="980" dy="22">1010</tspan>
+          <tspan x="980" dy="22">0101</tspan>
+          <tspan x="980" dy="22">1100</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -320" to="0 390"
+            dur="8s" repeatCount="indefinite"/>
+        </text>
+      </g>
+
+      <g>
+        <text x="1130" y="0">1010<tspan x="1130" dy="22">0101</tspan>
+          <tspan x="1130" dy="22">1110</tspan>
+          <animateTransform attributeName="transform"
+            type="translate" from="0 -200" to="0 390"
+            dur="6.5s" repeatCount="indefinite"/>
+        </text>
+      </g>
+    </g>
+
+    <!-- Dark overlay for text readability -->
+    <rect x="180" y="95" width="840" height="130"
+          rx="14" fill="#000" opacity=".72"
+          stroke="#00ff41" stroke-opacity=".4"/>
+
+    <!-- Main title -->
+    <text x="600" y="165"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="64"
+          font-weight="bold"
+          letter-spacing="5"
+          fill="#00ff41"
+          filter="url(#glow)">
+      HI! I AM A.DE.
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="200"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="14"
+          letter-spacing="4"
+          fill="#7CFF9B">
+      ACCESS DENIED // HE IS OFFLINE
+    </text>
+
+    <!-- Bottom line -->
+    <text x="600" y="285"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="12"
+          letter-spacing="3"
+          fill="#00ff41"
+          opacity=".8">
+      &gt; READ IF YOU WANT TO_
+    </text>
+
+    <!-- Border -->
+    <rect x="2" y="2" width="1196" height="316"
+          rx="12" fill="none"
+          stroke="#00ff41" stroke-width="2"
+          stroke-opacity=".65"/>
+
+  </g>
+</svg>
