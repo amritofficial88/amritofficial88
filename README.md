@@ -1,9 +1,13 @@
 
 <p align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:00FF9C,100:003B2F&text=AMRITANGSHU%20DEY&fontSize=42&fontColor=FFFFFF&fontAlignY=40&stroke=00FF9C&strokeWidth=1&animation=twinkling&desc=SOC%20ANALYST%20%2F%2F%20BLUE%20TEAM&descSize=15&descAlignY=60" width="100%" alt="Amritangshu Dey | SOC Analyst"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=%5B+SOC+%5D+MONITORING+SECURITY+TELEMETRY;%5B+THREAT+INTEL+%5D+ANALYSING+IOCs;%5B+BLUE+TEAM+%5D+DETECTION+ENGINEERING;%5B+STATUS+%5D+INVESTIGATE.+DETECT.+RESPOND." alt="Animated SOC terminal"/>
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/amritofficial88/amritofficial88/main/matrix-logo.svg"
+    width="100%"
+    alt="HI! I am A.DE - Matrix Logo"
+  />
+</div>
 
 <br/>
 
