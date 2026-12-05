@@ -1,187 +1,181 @@
-
-<p align="center">
+<!--  Cybersecurity Professional Theme              -->
+<!--  Just replace the [PLACEHOLDERS] with your info -->
+<!-- ============================================ -->
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/amritofficial88/amritofficial88/main/matrix-logo.svg"
-    width="100%"
-    alt="HI! I am A.DE - Matrix Logo"
-  />
-</div>
+
+<!-- Matrix Rain Banner (you can replace with your own GIF later) -->
+<img src="https://raw.githubusercontent.com/emilyxxie/green_rain/master/green_rain.gif" width="100%" alt="Matrix Digital Rain"/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/amritangshu-dey-infosec/">
-<img src="https://img.shields.io/badge/LINKEDIN-00FF9C?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/>
-</a>
-<a href="https://tryhackme.com/p/deamritangshuSOC">
-<img src="https://img.shields.io/badge/TRYHACKME-00FF9C?style=flat-square&logo=tryhackme&logoColor=000000" alt="TryHackMe"/>
-</a>
-<a href="https://medium.com/@amritangshu.official">
-<img src="https://img.shields.io/badge/MEDIUM-00FF9C?style=flat-square&logo=medium&logoColor=000000" alt="Medium"/>
-</a>
-<a href="mailto:workspace.amritangshu@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-00FF9C?style=flat-square&logo=gmail&logoColor=000000" alt="Email"/>
-</a>
+<!-- Typing Animation - Green Matrix Style -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=root%40matrix%3A~%23+whoami;Cybersecurity+Professional;Penetration+Tester+%7C+Red+Team;Defender+%7C+Blue+Team;Welcome+to+the+Grid..." alt="Typing SVG" />
 
-</p>
+<br/><br/>
 
----
+```diff
++ SYSTEM STATUS .............. ONLINE
++ SECURITY CLEARANCE ......... GRANTED
++ ENCRYPTION ................. AES-256
++ THREAT LEVEL ............... LOW
+```
 
-## `$ whoami`
-
-I'm **Amritangshu Dey**, a cybersecurity practitioner focused on Security Operations, threat investigation, and detection engineering.
-
-I work with security telemetry, investigate suspicious activity, and develop detection logic to improve defensive visibility.
-
-- **Experience:** Information Technology Intern at IRCTC
-- **Education:** B.Tech CSE — Cyber Security & Digital Forensics, VIT (Graduated 2026)
-- **Focus:** SOC Operations · Incident Response · Technical Support
-- **Location:** India (Bharat)
+</div>
 
 ---
 
-## `$ first_work_experience`
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Desktop Computer" width="25" height="25" /> `~/whoami`
 
-**Information Technology Intern — IRCTC**
+```bash
+$ cat /etc/profile
 
-`May 2025 – July 2025` · New Delhi, India
-
-- Built a repository of 2,000+ IOCs and threat keywords.
-- Analysed IPS and network security logs across NOC and Payment Gateway environments.
-- Investigated alerts, assessed severity, and escalated high-impact incidents.
-- Used threat intelligence and log analysis tools to support investigations.
-
----
-
-## `$ projects`
-
-| Project | Description |
-|---|---|
-| Log Analysis & Detection | Splunk and Sigma detections for Windows event logs, mapped to MITRE ATT&CK. |
-| Network Intrusion Detection | Suricata alerts, PCAP analysis, and network traffic investigation. |
-| File Integrity Monitoring | Python utility to detect unauthorized file and directory changes. |
-| Secure EHR Analytics | Privacy-preserving analytics using Federated Learning and Homomorphic Encryption. |
-| IrisShield | Iris recognition workflow using Python and OpenCV. |
-
-**More projects and investigations are in progress...**
+> Name        : [YOUR FULL NAME]
+> Role        : Cybersecurity Professional
+> Focus       : [e.g. Offensive Security | Defensive Security | AppSec | Cloud Security]
+> Location    : [Your City / Country] 🌍
+> Status      : Available for [freelance / full-time / collaboration]
+> Motto       : "The quieter you become, the more you are able to hear."
+```
 
 ---
 
-## `$ toolkit`
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked%20with%20Key.png" alt="Locked" width="25" height="25" /> `~/about`
 
-**SOC & Detection**
+```diff
+! I am a cybersecurity professional who lives at the intersection of
+! offense and defense. I break systems to understand how to protect them.
 
-<p>
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Wazuh-000000?style=for-the-badge&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Sigma-000000?style=for-the-badge&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-000000?style=for-the-badge&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Incident_Response-000000?style=for-the-badge&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Threat_Intelligence-000000?style=for-the-badge&logoColor=00FF9C"/>
-</p>
++ Specialties:
+  • Penetration Testing & Red Teaming
+  • Vulnerability Research & Exploit Development
+  • Network & Application Security
+  • Cloud Security (AWS / Azure / GCP)
+  • Threat Hunting & Incident Response
+  • Secure Code Review & DevSecOps
 
-**Network & Investigation**
-
-<p>
-<img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Suricata-000000?style=for-the-badge&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/VirusTotal-000000?style=for-the-badge&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/PCAP_Analysis-000000?style=for-the-badge&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Digital_Forensics-000000?style=for-the-badge&logoColor=00FF9C"/>
-</p>
-
-**Scripting & Platforms**
-
-<p>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Windows-000000?style=for-the-badge&logo=windows&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonaws&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=00FF9C"/>
-</p>
+- Currently exploring:
+  • [Add current learning focus, e.g. Advanced Active Directory attacks]
+  • [Another focus area]
+```
 
 ---
 
-## `$ certifications`
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="25" height="25" /> `~/arsenal` — Tools & Technologies
 
-- Certified AppSec Practitioner (CAP) — The SecOps Group
-- SC-900: Security, Compliance & Identity Fundamentals — Microsoft
-- NSE 1 & NSE 2 — Fortinet
-- CompTIA Security+ (SY0-701) — In Progress
+<div align="center">
 
----
+**Offensive**
 
-## `$ training`
+![Nmap](https://img.shields.io/badge/-Nmap-00FF41?style=for-the-badge&logo=nmap&logoColor=black)
+![Metasploit](https://img.shields.io/badge/-Metasploit-00FF41?style=for-the-badge&logo=metasploit&logoColor=black)
+![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-00FF41?style=for-the-badge&logo=burpsuite&logoColor=black)
+![Wireshark](https://img.shields.io/badge/-Wireshark-00FF41?style=for-the-badge&logo=wireshark&logoColor=black)
+![Hydra](https://img.shields.io/badge/-Hydra-00FF41?style=for-the-badge&logoColor=black)
+![SQLMap](https://img.shields.io/badge/-SQLMap-00FF41?style=for-the-badge&logoColor=black)
 
-**TryHackMe — Blue Team Learning Journey**
+**Defensive / Blue Team**
 
-<a href="https://tryhackme.com/p/deamritangshuSOC">
-<img src="https://img.shields.io/badge/TRYHACKME-Profile-00FF9C?style=for-the-badge&logo=tryhackme&logoColor=000000"/>
-</a>
+![Splunk](https://img.shields.io/badge/-Splunk-00FF41?style=for-the-badge&logo=splunk&logoColor=black)
+![ELK](https://img.shields.io/badge/-ELK%20Stack-00FF41?style=for-the-badge&logo=elastic&logoColor=black)
+![Wireshark](https://img.shields.io/badge/-Suricata-00FF41?style=for-the-badge&logoColor=black)
+![OSSEC](https://img.shields.io/badge/-OSSEC-00FF41?style=for-the-badge&logoColor=black)
 
-- 100+ Blue Team labs completed
-- 30+ Blue Team challenges completed
-- Top 5% global standing on TryHackMe
-- 3rd Place — VITB Annual Tech-Fest 2025
+**Languages & Scripting**
 
----
+![Python](https://img.shields.io/badge/-Python-00FF41?style=for-the-badge&logo=python&logoColor=black)
+![Bash](https://img.shields.io/badge/-Bash-00FF41?style=for-the-badge&logo=gnu-bash&logoColor=black)
+![PowerShell](https://img.shields.io/badge/-PowerShell-00FF41?style=for-the-badge&logo=powershell&logoColor=black)
+![Go](https://img.shields.io/badge/-Go-00FF41?style=for-the-badge&logo=go&logoColor=black)
+![C](https://img.shields.io/badge/-C-00FF41?style=for-the-badge&logo=c&logoColor=black)
 
-## `$ currently_working_on`
+**Cloud & Infrastructure**
 
-- AI × Security Automations
-- CVE Tracking and Vulnerability Analysis
-- Advanced Splunk SPL and Detection Engineering
-- macOS Security
+![AWS](https://img.shields.io/badge/-AWS-00FF41?style=for-the-badge&logo=amazon-aws&logoColor=black)
+![Docker](https://img.shields.io/badge/-Docker-00FF41?style=for-the-badge&logo=docker&logoColor=black)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-00FF41?style=for-the-badge&logo=kubernetes&logoColor=black)
+![Terraform](https://img.shields.io/badge/-Terraform-00FF41?style=for-the-badge&logo=terraform&logoColor=black)
+![Linux](https://img.shields.io/badge/-Linux-00FF41?style=for-the-badge&logo=linux&logoColor=black)
 
----
-
-## `$ github_telemetry`
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amritofficial88&theme=github_dark" width="100%" alt="GitHub contribution summary"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amritofficial88&theme=github_dark" width="49%" alt="GitHub statistics"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amritofficial88&theme=github_dark" width="49%" alt="Repository languages"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-</p>
+</div>
 
 ---
 
-## `$ connect`
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Trophy.png" alt="Trophy" width="25" height="25" /> `~/certifications`
 
-Open to connecting with SOC professionals, Blue Team practitioners, and security researchers.
+```bash
+$ ls -la ~/certs/
 
-<p align="center">
+drwxr-xr-x  [YEAR]  OSCP          # Offensive Security Certified Professional
+drwxr-xr-x  [YEAR]  CEH           # Certified Ethical Hacker
+drwxr-xr-x  [YEAR]  CompTIA_Sec+  # Security+
+drwxr-xr-x  [YEAR]  eJPT          # eLearnSecurity Junior Penetration Tester
+# Add or remove as needed
+```
 
-<a href="https://www.linkedin.com/in/amritangshu-dey-infosec/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0B1715?style=flat-square&logo=linkedin&logoColor=75F0B0"/>
-</a>
+---
 
-<a href="mailto:workspace.amritangshu@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-0B1715?style=flat-square&logo=gmail&logoColor=75F0B0"/>
-</a>
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="25" height="25" /> `~/projects`
 
-<a href="https://tryhackme.com/p/deamritangshuSOC">
-<img src="https://img.shields.io/badge/TryHackMe-Profile-0B1715?style=flat-square&logo=tryhackme&logoColor=75F0B0"/>
-</a>
+| Project | Description | Status |
+|---------|-------------|--------|
+| **[Project Name 1]** | [Short description – e.g. Custom C2 framework / AD lab automation] | `ACTIVE` |
+| **[Project Name 2]** | [Short description – e.g. Vulnerable web app for training] | `ACTIVE` |
+| **[Project Name 3]** | [Short description] | `ARCHIVED` |
 
-</p>
+> Replace the table rows with your real projects and link them:
+> `[Project Name](https://github.com/YOUR_USERNAME/repo-name)`
 
-<p align="center">
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123C32,100:050B14&height=80&section=footer" width="100%" alt="Footer"/>
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="25" height="25" /> `~/stats`
 
-</p>
+<div align="center">
 
+<!-- Replace YOUR_USERNAME with your actual GitHub username -->
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=00FF41&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00FF41"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Connect" width="25" height="25" /> `~/connect`
+
+<div align="center">
+
+```bash
+$ nc -lvnp 1337
+Listening on 0.0.0.0 1337 ...
+Connection received.
+```
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=black)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/-Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black)](mailto:YOUR_EMAIL@example.com)
+[![Twitter](https://img.shields.io/badge/-Twitter-00FF41?style=for-the-badge&logo=x&logoColor=black)](https://twitter.com/YOUR_TWITTER)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-00FF41?style=for-the-badge&logo=google-chrome&logoColor=black)](https://YOUR_PORTFOLIO_URL)
+[![TryHackMe](https://img.shields.io/badge/-TryHackMe-00FF41?style=for-the-badge&logo=tryhackme&logoColor=black)](https://tryhackme.com/p/YOUR_THM)
+[![HackTheBox](https://img.shields.io/badge/-HackTheBox-00FF41?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/profile/YOUR_HTB)
+
+</div>
+
+---
+
+<div align="center">
+
+```diff
+- ACCESS GRANTED
++ Stay curious. Stay ethical. Stay in the shadows.
+```
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00FF41&label=PROFILE+VIEWS" alt="Profile views"/>
+
+<br/><br/>
+
+<sub>Built with 💚 in the terminal • Inspired by The Matrix</sub>
+
+</div>
