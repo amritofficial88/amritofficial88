@@ -1,181 +1,159 @@
-<!--  Cybersecurity Professional Theme              -->
-<!--  Just replace the [PLACEHOLDERS] with your info -->
-<!-- ============================================ -->
+```bash
+# ═══════════════════════════════════════════════════════════════
+#  KERNEL BOOT SEQUENCE  //  MATRIX NODE 0x7F
+# ═══════════════════════════════════════════════════════════════
 
-<div align="center">
+[  0.000000] Linux version 6.1.0-matrix (root@node) (gcc 13.2.0)
+[  0.000001] Command line: BOOT_IMAGE=/vmlinuz root=/dev/sda1 quiet
+[  0.004128] CPU: Cybersecurity Professional // Red & Blue Team
+[  0.012447] Memory: Available for deep analysis
+[  0.028901] Network: Encrypted channels established
+[  0.041203] Security: Hardened. No open ports by default.
 
-<!-- Matrix Rain Banner (you can replace with your own GIF later) -->
-<img src="https://raw.githubusercontent.com/emilyxxie/green_rain/master/green_rain.gif" width="100%" alt="Matrix Digital Rain"/>
+root@matrix:~# whoami
+[YOUR_NAME]
 
-<br/>
+root@matrix:~# uname -a
+CyberSec/6.1.0 #1 SMP PREEMPT_DYNAMIC [Your Focus Area] x86_64
 
-<!-- Typing Animation - Green Matrix Style -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=root%40matrix%3A~%23+whoami;Cybersecurity+Professional;Penetration+Tester+%7C+Red+Team;Defender+%7C+Blue+Team;Welcome+to+the+Grid..." alt="Typing SVG" />
-
-<br/><br/>
+root@matrix:~# cat /etc/os-release
+NAME="[YOUR_NAME]"
+VERSION="Cybersecurity Professional"
+ID=operator
+PRETTY_NAME="Penetration Testing • AppSec • Threat Hunting"
+HOME_URL="https://github.com/YOUR_USERNAME"
+SUPPORT_URL="mailto:YOUR_EMAIL@example.com"
+```
 
 ```diff
-+ SYSTEM STATUS .............. ONLINE
-+ SECURITY CLEARANCE ......... GRANTED
-+ ENCRYPTION ................. AES-256
-+ THREAT LEVEL ............... LOW
++ STATUS .............. ONLINE
++ CLEARANCE ........... LEVEL_5
++ ENCRYPTION .......... ENABLED
++ THREAT_LEVEL ........ MONITORING
 ```
 
-</div>
-
 ---
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Desktop Computer" width="25" height="25" /> `~/whoami`
 
 ```bash
-$ cat /etc/profile
+root@matrix:~# cat ~/README.md
+```
 
-> Name        : [YOUR FULL NAME]
-> Role        : Cybersecurity Professional
-> Focus       : [e.g. Offensive Security | Defensive Security | AppSec | Cloud Security]
-> Location    : [Your City / Country] 🌍
-> Status      : Available for [freelance / full-time / collaboration]
-> Motto       : "The quieter you become, the more you are able to hear."
+```
+╔══════════════════════════════════════════════════════════════╗
+║  OPERATOR PROFILE                                            ║
+╠══════════════════════════════════════════════════════════════╣
+║  Role        : Cybersecurity Professional                    ║
+║  Specialty   : [Offensive Security / Blue Team / AppSec]     ║
+║  Location    : [City, Country]                               ║
+║  Status      : Available for collaboration & research        ║
+║  Motto       : "Access granted. Curiosity never sleeps."     ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
 ---
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked%20with%20Key.png" alt="Locked" width="25" height="25" /> `~/about`
-
-```diff
-! I am a cybersecurity professional who lives at the intersection of
-! offense and defense. I break systems to understand how to protect them.
-
-+ Specialties:
-  • Penetration Testing & Red Teaming
-  • Vulnerability Research & Exploit Development
-  • Network & Application Security
-  • Cloud Security (AWS / Azure / GCP)
-  • Threat Hunting & Incident Response
-  • Secure Code Review & DevSecOps
-
-- Currently exploring:
-  • [Add current learning focus, e.g. Advanced Active Directory attacks]
-  • [Another focus area]
-```
-
----
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="25" height="25" /> `~/arsenal` — Tools & Technologies
-
-<div align="center">
-
-**Offensive**
-
-![Nmap](https://img.shields.io/badge/-Nmap-00FF41?style=for-the-badge&logo=nmap&logoColor=black)
-![Metasploit](https://img.shields.io/badge/-Metasploit-00FF41?style=for-the-badge&logo=metasploit&logoColor=black)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-00FF41?style=for-the-badge&logo=burpsuite&logoColor=black)
-![Wireshark](https://img.shields.io/badge/-Wireshark-00FF41?style=for-the-badge&logo=wireshark&logoColor=black)
-![Hydra](https://img.shields.io/badge/-Hydra-00FF41?style=for-the-badge&logoColor=black)
-![SQLMap](https://img.shields.io/badge/-SQLMap-00FF41?style=for-the-badge&logoColor=black)
-
-**Defensive / Blue Team**
-
-![Splunk](https://img.shields.io/badge/-Splunk-00FF41?style=for-the-badge&logo=splunk&logoColor=black)
-![ELK](https://img.shields.io/badge/-ELK%20Stack-00FF41?style=for-the-badge&logo=elastic&logoColor=black)
-![Wireshark](https://img.shields.io/badge/-Suricata-00FF41?style=for-the-badge&logoColor=black)
-![OSSEC](https://img.shields.io/badge/-OSSEC-00FF41?style=for-the-badge&logoColor=black)
-
-**Languages & Scripting**
-
-![Python](https://img.shields.io/badge/-Python-00FF41?style=for-the-badge&logo=python&logoColor=black)
-![Bash](https://img.shields.io/badge/-Bash-00FF41?style=for-the-badge&logo=gnu-bash&logoColor=black)
-![PowerShell](https://img.shields.io/badge/-PowerShell-00FF41?style=for-the-badge&logo=powershell&logoColor=black)
-![Go](https://img.shields.io/badge/-Go-00FF41?style=for-the-badge&logo=go&logoColor=black)
-![C](https://img.shields.io/badge/-C-00FF41?style=for-the-badge&logo=c&logoColor=black)
-
-**Cloud & Infrastructure**
-
-![AWS](https://img.shields.io/badge/-AWS-00FF41?style=for-the-badge&logo=amazon-aws&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-00FF41?style=for-the-badge&logo=docker&logoColor=black)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-00FF41?style=for-the-badge&logo=kubernetes&logoColor=black)
-![Terraform](https://img.shields.io/badge/-Terraform-00FF41?style=for-the-badge&logo=terraform&logoColor=black)
-![Linux](https://img.shields.io/badge/-Linux-00FF41?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
----
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Trophy.png" alt="Trophy" width="25" height="25" /> `~/certifications`
 
 ```bash
-$ ls -la ~/certs/
+root@matrix:~# ls -la ~/skills/
+```
 
-drwxr-xr-x  [YEAR]  OSCP          # Offensive Security Certified Professional
-drwxr-xr-x  [YEAR]  CEH           # Certified Ethical Hacker
-drwxr-xr-x  [YEAR]  CompTIA_Sec+  # Security+
-drwxr-xr-x  [YEAR]  eJPT          # eLearnSecurity Junior Penetration Tester
-# Add or remove as needed
+```
+drwxr-xr-x  offensive/
+│   ├── nmap  metasploit  burpsuite  sqlmap  hydra
+│   ├── bloodhound  crackmapexec  impacket  responder
+│   └── custom_exploits  privilege_escalation
+
+drwxr-xr-x  defensive/
+│   ├── wireshark  splunk  elk  suricata  ossec
+│   ├── yara  volatility  autopsy  thehive
+│   └── threat_hunting  incident_response
+
+drwxr-xr-x  languages/
+│   ├── python  bash  powershell  go  c
+│   └── javascript  sql  assembly
+
+drwxr-xr-x  infrastructure/
+    ├── aws  azure  docker  kubernetes  terraform
+    └── linux  networking  active_directory
 ```
 
 ---
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="25" height="25" /> `~/projects`
-
-| Project | Description | Status |
-|---------|-------------|--------|
-| **[Project Name 1]** | [Short description – e.g. Custom C2 framework / AD lab automation] | `ACTIVE` |
-| **[Project Name 2]** | [Short description – e.g. Vulnerable web app for training] | `ACTIVE` |
-| **[Project Name 3]** | [Short description] | `ARCHIVED` |
-
-> Replace the table rows with your real projects and link them:
-> `[Project Name](https://github.com/YOUR_USERNAME/repo-name)`
-
----
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="25" height="25" /> `~/stats`
-
-<div align="center">
-
-<!-- Replace YOUR_USERNAME with your actual GitHub username -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=00FF41&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00FF41"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="GitHub Streak"/>
-
-</div>
-
----
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Connect" width="25" height="25" /> `~/connect`
-
-<div align="center">
 
 ```bash
-$ nc -lvnp 1337
-Listening on 0.0.0.0 1337 ...
-Connection received.
+root@matrix:~# cat ~/certs.list
 ```
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=black)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/-Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black)](mailto:YOUR_EMAIL@example.com)
-[![Twitter](https://img.shields.io/badge/-Twitter-00FF41?style=for-the-badge&logo=x&logoColor=black)](https://twitter.com/YOUR_TWITTER)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-00FF41?style=for-the-badge&logo=google-chrome&logoColor=black)](https://YOUR_PORTFOLIO_URL)
-[![TryHackMe](https://img.shields.io/badge/-TryHackMe-00FF41?style=for-the-badge&logo=tryhackme&logoColor=black)](https://tryhackme.com/p/YOUR_THM)
-[![HackTheBox](https://img.shields.io/badge/-HackTheBox-00FF41?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/profile/YOUR_HTB)
+```
+[✓] OSCP     - Offensive Security Certified Professional   (YEAR)
+[✓] CEH      - Certified Ethical Hacker                    (YEAR)
+[✓] eJPT     - eLearnSecurity Junior Penetration Tester    (YEAR)
+[✓] Sec+     - CompTIA Security+                           (YEAR)
+# Add / remove as needed
+```
+
+---
+
+```bash
+root@matrix:~# ps aux | grep projects
+```
+
+```
+USER       PID  %CPU  %MEM    VSZ   RSS  TTY  STAT  START   TIME  COMMAND
+operator  1337  12.4   8.1  245680  98432 pts/0  S+   00:00   0:42  [Project_Name_1]  → short description
+operator  2048   9.8   5.3  198440  64200 pts/1  S+   00:00   0:31  [Project_Name_2]  → short description
+operator  4096   4.2   3.1  156220  38112 pts/2  S    00:00   0:18  [Project_Name_3]  → short description
+```
+
+> Link them like: `[Project_Name_1](https://github.com/YOUR_USERNAME/repo)`
+
+---
+
+```bash
+root@matrix:~# neofetch --github
+```
+
+<div align="center">
+
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=C0C0C0&count_private=true"/>
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=C0C0C0"/>
 
 </div>
 
 ---
 
-<div align="center">
-
-```diff
-- ACCESS GRANTED
-+ Stay curious. Stay ethical. Stay in the shadows.
+```bash
+root@matrix:~# netstat -tuln | grep LISTEN
 ```
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00FF41&label=PROFILE+VIEWS" alt="Profile views"/>
+```
+tcp   0.0.0.0:22     LISTEN   →  SSH (secure access only)
+tcp   0.0.0.0:443    LISTEN   →  HTTPS
+tcp   0.0.0.0:1337   LISTEN   →  Collaboration channel open
+```
 
-<br/><br/>
+<div align="center">
 
-<sub>Built with 💚 in the terminal • Inspired by The Matrix</sub>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-00FF41?style=flat-square&logo=linkedin&logoColor=black)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-00FF41?style=flat-square&logo=gmail&logoColor=black)](mailto:YOUR_EMAIL@example.com)
+[![Twitter](https://img.shields.io/badge/X-00FF41?style=flat-square&logo=x&logoColor=black)](https://twitter.com/YOUR_HANDLE)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-00FF41?style=flat-square&logo=tryhackme&logoColor=black)](https://tryhackme.com/p/YOUR_THM)
+[![HackTheBox](https://img.shields.io/badge/HackTheBox-00FF41?style=flat-square&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/profile/YOUR_HTB)
 
+</div>
+
+---
+
+```bash
+root@matrix:~# dmesg | tail -n 5
+[  42.001] System integrity check passed.
+[  42.014] All services running under least privilege.
+[  42.028] Audit logging enabled.
+[  42.041] Operator online. Ready for tasking.
+[  42.055] Access granted.
+
+root@matrix:~# _
+```
+
+<div align="center">
+<sub>Matrix Node // Stay curious. Stay ethical.</sub><br/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=00FF41&label=VIEW_COUNT" alt="views"/>
 </div>
